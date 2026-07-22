@@ -19,7 +19,7 @@
   },
   "report": {
     "to": "usuario.dmc@gmail.com",
-    "subject": "LINCOLN - Comisiones Calculadas",
+    "subject": "LINCOLN - Report comisiones calculadas ",
     "body_html": "Estimado(a), <br>Adjunto encontrarás el archivo con las comisiones calculadas.<br>Saludos."
   }
 }
